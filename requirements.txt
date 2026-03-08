@@ -23,7 +23,7 @@ django-filter==24.2
 # redis==5.0.1
 
 # Image Processing
-Pillow==10.2.0
+Pillow
 
 # Forms & Validation
 # django-crispy-forms==2.1
