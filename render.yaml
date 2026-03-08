@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: techcanteen-erp
+    runtime: python3
+    buildCommand: "./build.sh"
+    startCommand: "gunicorn resturant.wsgi:application --bind 0.0.0.0:"
+    envVars:
+      - key: SECRET_KEY
+        generateValue: true
+      - key: DEBUG
+        value: false
+      - key: DJANGO_SETTINGS_MODULE
+        value: resturant.settings
+      - key: DATABASE_URL
+        fromDatabase:
+          type: postgresql
+          name: techcanteen-db
+          property: connectionString

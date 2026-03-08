@@ -37,3 +37,12 @@ pytest-django==4.8.0
 
 # Development
 django-debug-toolbar==4.3.0
+
+# Production server
+gunicorn==21.2.0
+
+# Database for production (PostgreSQL)
+psycopg2-binary==2.9.10
+
+# Database URL parsing
+dj-database-url==2.1.0
