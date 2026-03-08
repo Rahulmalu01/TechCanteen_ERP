@@ -1,0 +1,91 @@
+{% extends "base.html" %}
+{% load static %}
+{% block content %}
+{% if messages %}
+    {% for message in messages %}
+        <div class="error-message">
+            {{ message }}
+        </div>
+    {% endfor %}
+{% endif %}
+    <link rel="stylesheet" href='{% static "css/account/signup.css" %}'>
+    <div class="auth-container">
+        <div class="auth-card">
+            <div class="auth-header">
+                <div class="auth-logo">👨‍🍳</div>
+                <h1>Create Your Account</h1>
+                <p>Join our restaurant community today</p>
+            </div>
+            <div class="success-message" id="successMessage"></div>
+            <form method="POST" action="{% url 'signup' %}" id="signupForm">
+                {% csrf_token %}
+                <div class="form-row">
+                    <div class="form-group">
+                        <label class="form-label">First Name</label>
+                        <input type="text" class="form-input" id="firstName" name="firstName" placeholder="John" required/>
+                        <div class="error-message" id="firstNameError"></div>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Last Name</label>
+                        <input type="text" class="form-input" id="lastName" name="lastName" placeholder="Doe" required/>
+                        <div class="error-message" id="lastNameError"></div>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Email Address</label>
+                    <input type="email" class="form-input" id="email" name="email" placeholder="your.email@example.com" required/>
+                    <div class="error-message" id="emailError"></div>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Phone Number</label>
+                    <input type="tel" class="form-input" id="phone" name="phone" placeholder="+1 (555) 000-0000" />
+                    <div class="error-message" id="phoneError"></div>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Password</label>
+                    <div class="password-wrapper">
+                        <input type="password" class="form-input" id="password" name="password" placeholder="Create a strong password" required/>
+                        <button type="button" class="toggle-password" id="togglePassword1">
+                            <i class="bi bi-eye"></i>
+                        </button>
+                    </div>
+                    <div class="password-strength" id="passwordStrength">
+                        <div class="password-strength-bar" id="passwordStrengthBar"></div>
+                    </div>
+                    <div class="error-message" id="passwordError"></div>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Confirm Password</label>
+                    <div class="password-wrapper">
+                        <input type="password" class="form-input" id="confirmPassword" name="confirmPassword" placeholder="Confirm your password" required/>
+                        <button type="button" class="toggle-password" id="togglePassword2">
+                            <i class="bi bi-eye"></i>
+                        </button>
+                    </div>
+                    <div class="error-message" id="confirmPasswordError"></div>
+                </div>
+                <div class="terms-checkbox">
+                    <input type="checkbox" id="terms" name="terms" required />
+                    <label for="terms">
+                        I agree to the <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a>
+                    </label>
+                </div>
+                <button type="submit" class="auth-btn">Create Account</button>
+            </form>
+            <div class="divider">
+                <div class="divider-line"></div>
+                <div class="divider-text">OR</div>
+                <div class="divider-line"></div>
+            </div>
+            <div class="social-login">
+                <button type="button" class="social-btn" title="Sign up with Google"><i class="bi bi-google"></i></button>
+                <button type="button" class="social-btn" title="Sign up with Facebook"><i class="bi bi-facebook"></i></button>
+                <button type="button" class="social-btn" title="Sign up with GitHub"><i class="bi bi-github"></i></button>
+            </div>
+            <div class="auth-footer">
+                Already have an account? <a href="{% url 'login' %}">Login here</a>
+            </div>
+        </div>
+    </div>
+    <script src='{% static "js/account/signup.js" %}'></script>
+{% endblock content %}

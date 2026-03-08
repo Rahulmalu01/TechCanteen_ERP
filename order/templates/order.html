@@ -1,0 +1,72 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block content %}
+    <link rel="stylesheet" href='{% static "css/order/order.css" %}'>
+    <section class="hero py-5 text-center">
+        <div class="container">
+            <h1 class="display-5 fw-bold">Taste the Magic!</h1>
+            <p class="lead">Today's Special: Masala Dosa & Veg Biryani</p>
+        </div>
+    </section>
+    <div class="container my-4"></div>
+        <div class="row g-3 mb-3">
+            <div class="col-md-8">
+                <input type="text" id="searchInput" class="form-control form-control-lg" placeholder="Search food...">
+            </div>
+            <div class="col-md-4">
+                <button class="btn btn-dark w-100 btn-lg">
+                    <i class="bi bi-people"></i> Start Group Order
+                </button>
+            </div>
+        </div>
+        <div class="mb-4 text-center">
+            <button class="btn btn-outline-secondary filter-btn" data-category="all">All</button>
+            <button class="btn btn-outline-secondary filter-btn" data-category="snacks">Snacks</button>
+            <button class="btn btn-outline-secondary filter-btn" data-category="main">Main Course</button>
+            <button class="btn btn-outline-secondary filter-btn" data-category="beverages">Beverages</button>
+            <button class="btn btn-outline-secondary filter-btn" data-category="desserts">Desserts</button>
+        </div>
+        <div class="row g-4" id="foodContainer">
+            <div class="col-md-4 food-item" data-name="masala dosa" data-category="main">
+                <div class="card shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1630383249896-424e482df921?w=600" class="card-img-top" height="200" style="object-fit:cover;">
+                    <div class="card-body">
+                        <h5 class="card-title">Masala Dosa</h5>
+                        <p class="text-muted">Main Course</p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <span class="price">₹60</span>
+                            <button class="btn btn-warning addCart">Add</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 food-item" data-name="paneer burger" data-category="snacks">
+                <div class="card shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600" class="card-img-top" height="200" style="object-fit:cover;">
+                    <div class="card-body">
+                        <h5 class="card-title">Paneer Tikka Burger</h5>
+                        <p class="text-muted">Snacks</p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <span class="price">₹80</span>
+                            <button class="btn btn-warning addCart">Add</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 food-item" data-name="veg biryani" data-category="main">
+                <div class="card shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=600" class="card-img-top" height="200" style="object-fit:cover;">
+                    <div class="card-body">
+                        <h5 class="card-title">Veg Biryani</h5>
+                        <p class="text-muted">Main Course</p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <span class="price">₹120</span>
+                            <button class="btn btn-warning addCart">Add</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src='{% static "js/order/order.js" %}'></script>
+{% endblock %}

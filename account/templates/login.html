@@ -1,0 +1,62 @@
+﻿{% extends "base.html" %}
+{% load static %}
+{% block content %}
+{% if messages %}
+    {% for message in messages %}
+        <div class="error-message">
+            {{ message }}
+        </div>
+    {% endfor %}
+{% endif %}
+<link rel="stylesheet" href='{% static "css/account/login.css" %}'>
+<div class="auth-container">
+    <div class="auth-card">
+        <div class="auth-header">
+            <div class="auth-logo">🔐</div>
+            <h1>Login to Your Account</h1>
+            <p>Welcome back to our restaurant</p>
+        </div>
+        <div class="success-message" id="successMessage"></div>
+        <form method="POST" action="{% url 'login' %}">
+            {% csrf_token %}
+            <div class="form-group">
+                <label class="form-label">Email Address</label>
+                <input type="email" class="form-input" id="email" name="email" placeholder="Enter your email" required/>
+                <div class="error-message" id="emailError"></div>
+            </div>
+            <div class="form-group">
+                <label class="form-label">Password</label>
+                <div class="password-wrapper">
+                    <input type="password" class="form-input" id="password" name="password" placeholder="Enter your password" required/>
+                    <button type="button" class="toggle-password" id="togglePassword">
+                        <i class="bi bi-eye"></i>
+                    </button>
+                </div>
+                <div class="error-message" id="passwordError"></div>
+            </div>
+            <div class="form-footer">
+                <div class="remember-me">
+                    <input type="checkbox" id="rememberMe" name="rememberMe" />
+                    <label for="rememberMe">Remember me</label>
+                </div>
+                <a href="#" class="forget-password">Forgot password?</a>
+            </div>
+            <button type="submit" class="auth-btn">Login</button>
+        </form>
+        <div class="divider">
+            <div class="divider-line"></div>
+            <div class="divider-text">OR</div>
+            <div class="divider-line"></div>
+        </div>
+        <div class="social-login">
+            <button type="button" class="social-btn" title="Login with Google"><i class="bi bi-google"></i></button>
+            <button type="button" class="social-btn" title="Login with Facebook"><i class="bi bi-facebook"></i></button>
+            <button type="button" class="social-btn" title="Login with GitHub"><i class="bi bi-github"></i></button>
+        </div>
+        <div class="auth-footer">
+            Don't have an account? <a href="{% url 'signup' %}">Sign up here</a>
+        </div>
+    </div>
+</div>
+<script src="{% static 'js/account/login.js' %}"></script>
+{% endblock content %}

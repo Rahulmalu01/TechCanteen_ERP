@@ -1,0 +1,89 @@
+{% extends "base.html" %}
+{% load static %}
+{% block content %}
+    <link rel="stylesheet" href='{% static "css/membership/index.css" %}'>
+<section class="hero-section text-center">
+    <div class="container">
+        <div class="gold-badge animate__animated animate__bounceIn">👑</div>
+        <h1 class="display-5 fw-bold">Gold Membership</h1>
+        <p class="lead text-light">Upgrade your canteen experience</p>
+    </div>
+</section>
+<div class="container my-5">
+    <div class="row g-4">
+        <div class="col-md-6">
+            <div class="card membership-card p-4 h-100 animate__animated animate__fadeInLeft">
+                <h3 class="fw-bold">Regular</h3>
+                <h1 class="fw-bold">₹0 <small class="text-muted fs-6">Free Forever</small></h1>
+                <ul class="mt-4">
+                    <li>Standard ordering</li>
+                    <li>Basic support</li>
+                    <li>Regular pricing</li>
+                </ul>
+            </div>
+        </div>
+        <div class="col-md-6">
+            <div class="card membership-card gold-card p-4 h-100 animate__animated animate__fadeInRight">
+                <div class="popular-badge">Most Popular</div>
+                <h3 class="fw-bold">Gold Member</h3>
+                <h1 class="fw-bold">₹199 <small class="text-muted fs-6">per Semester</small></h1>
+                <ul class="mt-4">
+                    <li>All benefits included</li>
+                    <li>5% instant cashback</li>
+                    <li>Priority kitchen queue</li>
+                    <li>Exclusive items</li>
+                    <li>24/7 premium support</li>
+                </ul>
+                <button class="btn btn-gold mt-3 w-100">Subscribe Now</button>
+            </div>
+        </div>
+    </div>
+    <div class="card p-5 mt-5 membership-card">
+        <h2 class="text-center fw-bold mb-4">Premium Benefits You'll Love</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="benefit-card text-center"><h5>💰 5% Cashback</h5></div>
+            </div>
+            <div class="col-md-4">
+                <div class="benefit-card text-center"><h5>⚡ Priority Processing</h5></div>
+            </div>
+            <div class="col-md-4">
+                <div class="benefit-card text-center"><h5>🎁 Exclusive Items</h5></div>
+            </div>
+            <div class="col-md-4">
+                <div class="benefit-card text-center"><h5>👥 Group Coordination</h5></div>
+            </div>
+            <div class="col-md-4">
+                <div class="benefit-card text-center"><h5>⏱ Skip the Queue</h5></div>
+            </div>
+            <div class="col-md-4">
+                <div class="benefit-card text-center"><h5>📈 Monthly Bonus Offers</h5></div>
+            </div>
+        </div>
+    </div>
+    <div class="savings-section p-5 mt-5 text-center">
+        <h3 class="fw-bold mb-3">Save More Than You Pay!</h3>
+        <p class="text-muted">With just 2-3 orders per week, the Gold Membership pays for itself.</p>
+        <div class="row mt-4">
+            <div class="col-md-4">
+                <div class="stat-box">
+                    <h2 class="text-danger fw-bold">2-3</h2>
+                    <p>Orders / Week</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="stat-box">
+                    <h2 class="text-warning fw-bold">₹200+</h2>
+                    <p>Saved / Semester</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="stat-box">
+                    <h2 class="text-success fw-bold">101%</h2>
+                    <p>ROI</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock content %}

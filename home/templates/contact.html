@@ -1,0 +1,185 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+<link rel="stylesheet" href='{% static "css/contact/contact.css" %}'>
+
+<!-- Hero Section -->
+<section class="hero py-5 text-center" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white;">
+    <div class="container">
+        <h1 class="display-4 fw-bold mb-3">Get in Touch</h1>
+        <p class="lead">We'd love to hear from you. Send us a message!</p>
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section class="py-5">
+    <div class="container">
+        <div class="row g-5">
+            <!-- Contact Form -->
+            <div class="col-md-6">
+                <h2 class="fw-bold mb-4">Send us a Message</h2>
+                <form id="contactForm" method="POST" action="{% url 'contact' %}">
+                    {% csrf_token %}
+                    <div class="mb-3">
+                        <label for="name" class="form-label fw-bold">Full Name</label>
+                        <input type="text" class="form-control form-control-lg" id="name" name="name" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="email" class="form-label fw-bold">Email Address</label>
+                        <input type="email" class="form-control form-control-lg" id="email" name="email" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="phone" class="form-label fw-bold">Phone Number</label>
+                        <input type="tel" class="form-control form-control-lg" id="phone" name="phone" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="subject" class="form-label fw-bold">Subject</label>
+                        <input type="text" class="form-control form-control-lg" id="subject" name="subject" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="message" class="form-label fw-bold">Message</label>
+                        <textarea class="form-control form-control-lg" id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-warning btn-lg w-100 fw-bold">Send Message</button>
+                </form>
+            </div>
+
+            <!-- Contact Info -->
+            <div class="col-md-6">
+                <h2 class="fw-bold mb-4">Contact Information</h2>
+                
+                <div class="mb-4 p-4 bg-light rounded">
+                    <div class="d-flex align-items-start mb-3">
+                        <i class="bi bi-geo-alt-fill text-warning me-3" style="font-size: 1.5rem;"></i>
+                        <div>
+                            <h6 class="fw-bold mb-2">Visit Us</h6>
+                            <p class="text-muted mb-0">123 Food Street<br>Restaurant City, RC 12345<br>India</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mb-4 p-4 bg-light rounded">
+                    <div class="d-flex align-items-start mb-3">
+                        <i class="bi bi-telephone-fill text-warning me-3" style="font-size: 1.5rem;"></i>
+                        <div>
+                            <h6 class="fw-bold mb-2">Call Us</h6>
+                            <p class="text-muted mb-0">+91 98765 43210<br>+91 12345 67890</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mb-4 p-4 bg-light rounded">
+                    <div class="d-flex align-items-start mb-3">
+                        <i class="bi bi-envelope-fill text-warning me-3" style="font-size: 1.5rem;"></i>
+                        <div>
+                            <h6 class="fw-bold mb-2">Email Us</h6>
+                            <p class="text-muted mb-0">info@restaurant.com<br>orders@restaurant.com</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mb-4 p-4 bg-light rounded">
+                    <div class="d-flex align-items-start mb-3">
+                        <i class="bi bi-clock-fill text-warning me-3" style="font-size: 1.5rem;"></i>
+                        <div>
+                            <h6 class="fw-bold mb-2">Working Hours</h6>
+                            <p class="text-muted mb-2">Monday - Friday: 10:00 AM - 10:00 PM</p>
+                            <p class="text-muted mb-0">Saturday - Sunday: 12:00 PM - 11:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Map Section -->
+<section class="py-5 bg-light">
+    <div class="container">
+        <h2 class="text-center fw-bold mb-5">Find Us on Map</h2>
+        <div class="ratio ratio-16x9">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3501.564970381848!2d77.20398842346897!3d28.613939675741447!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ce3d7d6b7d7d7%3A0x6c6b6b6b6b6b6b6b!2sRestaurant!5e0!3m2!1sen!2sin!4v1234567890123" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+    </div>
+</section>
+
+<!-- FAQ Section -->
+<section class="py-5">
+    <div class="container">
+        <h2 class="text-center fw-bold mb-5">Frequently Asked Questions</h2>
+        <div class="row">
+            <div class="col-md-8 mx-auto">
+                <div class="accordion" id="faqAccordion">
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                                What are your delivery timings?
+                            </button>
+                        </h2>
+                        <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                We deliver from 12:00 PM to 10:00 PM on weekdays and weekends. Standard delivery takes 30-45 minutes depending on your location.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button fw-bold collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                                Do you offer catering services?
+                            </button>
+                        </h2>
+                        <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                Yes! We offer catering services for events, parties, and corporate functions. Contact us for custom quotes.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button fw-bold collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                                Are there vegetarian options?
+                            </button>
+                        </h2>
+                        <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                Absolutely! We have a wide variety of vegetarian and vegan options available on our menu.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button fw-bold collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+                                Do you have allergen information?
+                            </button>
+                        </h2>
+                        <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                Yes, we provide detailed allergen information for all our dishes. Please mention your allergies when ordering.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA Section -->
+<section class="py-5 bg-dark text-white text-center">
+    <div class="container">
+        <h2 class="fw-bold mb-3">Join Our Newsletter</h2>
+        <p class="lead mb-4">Get special offers, new dishes updates, and more!</p>
+        <form class="row g-2 justify-content-center">
+            <div class="col-auto">
+                <input type="email" class="form-control form-control-lg" placeholder="Enter your email" required>
+            </div>
+            <div class="col-auto">
+                <button type="submit" class="btn btn-warning btn-lg">Subscribe</button>
+            </div>
+        </form>
+    </div>
+</section>
+
+<script src='{% static "js/contact/contact.js" %}'></script>
+{% endblock %}

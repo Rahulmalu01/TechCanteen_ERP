@@ -1,0 +1,151 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+<link rel="stylesheet" href='{% static "css/about/about.css" %}'>
+
+<!-- Hero Section -->
+<section class="hero py-5 text-center" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white;">
+    <div class="container">
+        <h1 class="display-4 fw-bold mb-3">About Our Restaurant</h1>
+        <p class="lead">Crafting culinary excellence since 2010</p>
+    </div>
+</section>
+
+<!-- Our Story Section -->
+<section class="py-5">
+    <div class="container">
+        <div class="row align-items-center g-5">
+            <div class="col-md-6">
+                <img src="https://images.unsplash.com/photo-1495521821757-a1efb6729352?w=500" alt="Restaurant" class="img-fluid rounded shadow">
+            </div>
+            <div class="col-md-6">
+                <h2 class="fw-bold mb-4">Our Story</h2>
+                <p class="lead text-muted mb-3">Welcome to a place where tradition meets innovation. Our restaurant was founded with a passion for delivering exceptional dining experiences.</p>
+                <p class="text-muted mb-3">We believe in using only the finest, freshest ingredients sourced from trusted local suppliers. Our expert chefs combine traditional recipes with modern cooking techniques to create unforgettable dishes.</p>
+                <p class="text-muted">Every meal is prepared with love and care, ensuring that every customer leaves with a satisfied smile and a desire to return.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Values Section -->
+<section class="py-5 bg-light">
+    <div class="container">
+        <h2 class="text-center fw-bold mb-5">Our Values</h2>
+        <div class="row g-4">
+            <div class="col-md-3">
+                <div class="card border-0 text-center p-4 h-100">
+                    <div class="mb-3">
+                        <i class="bi bi-heart-fill text-danger" style="font-size: 3rem;"></i>
+                    </div>
+                    <h5 class="fw-bold mb-3">Quality</h5>
+                    <p class="text-muted small">Premium ingredients and meticulous preparation in every dish</p>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card border-0 text-center p-4 h-100">
+                    <div class="mb-3">
+                        <i class="bi bi-people-fill text-info" style="font-size: 3rem;"></i>
+                    </div>
+                    <h5 class="fw-bold mb-3">Community</h5>
+                    <p class="text-muted small">Building relationships and supporting local communities</p>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card border-0 text-center p-4 h-100">
+                    <div class="mb-3">
+                        <i class="bi bi-flower1 text-success" style="font-size: 3rem;"></i>
+                    </div>
+                    <h5 class="fw-bold mb-3">Sustainability</h5>
+                    <p class="text-muted small">Eco-friendly practices and responsible sourcing</p>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card border-0 text-center p-4 h-100">
+                    <div class="mb-3">
+                        <i class="bi bi-star-fill text-warning" style="font-size: 3rem;"></i>
+                    </div>
+                    <h5 class="fw-bold mb-3">Excellence</h5>
+                    <p class="text-muted small">Continuous improvement and innovation in everything we do</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Team Section -->
+<section class="py-5">
+    <div class="container">
+        <h2 class="text-center fw-bold mb-5">Meet Our Team</h2>
+        <div class="row g-4">
+            <div class="col-md-6 col-lg-3">
+                <div class="card border-0 shadow-sm text-center">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300" class="card-img-top" alt="Chef" style="height: 250px; object-fit: cover;">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Chef Rajesh</h5>
+                        <p class="text-muted small">Head Chef</p>
+                        <p class="small">20+ years of culinary expertise in Indian cuisine</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+                <div class="card border-0 shadow-sm text-center">
+                    <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=300" class="card-img-top" alt="Manager" style="height: 250px; object-fit: cover;">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Priya Sharma</h5>
+                        <p class="text-muted small">Restaurant Manager</p>
+                        <p class="small">Dedicated to exceptional customer service</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+                <div class="card border-0 shadow-sm text-center">
+                    <img src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b0?w=300" class="card-img-top" alt="Sous Chef" style="height: 250px; object-fit: cover;">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Chef Vikram</h5>
+                        <p class="text-muted small">Sous Chef</p>
+                        <p class="small">Specialist in traditional and fusion recipes</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+                <div class="card border-0 shadow-sm text-center">
+                    <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=300" class="card-img-top" alt="Chef" style="height: 250px; object-fit: cover;">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Chef Anaya</h5>
+                        <p class="text-muted small">Pastry Chef</p>
+                        <p class="small">Expert in desserts and baking</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Stats Section -->
+<section class="py-5 bg-dark text-white text-center">
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-md-3">
+                <h3 class="display-5 fw-bold text-warning">1000+</h3>
+                <p class="lead">Happy Customers</p>
+            </div>
+            <div class="col-md-3">
+                <h3 class="display-5 fw-bold text-warning">50+</h3>
+                <p class="lead">Signature Dishes</p>
+            </div>
+            <div class="col-md-3">
+                <h3 class="display-5 fw-bold text-warning">15+</h3>
+                <p class="lead">Years Experience</p>
+            </div>
+            <div class="col-md-3">
+                <h3 class="display-5 fw-bold text-warning">5?</h3>
+                <p class="lead">Rating</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<script src='{% static "js/about/about.js" %}'></script>
+{% endblock %}
