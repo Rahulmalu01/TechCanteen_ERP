@@ -1,0 +1,112 @@
+:root {
+    --bg-color: #f8f9fa;
+    --hero-gradient: linear-gradient(135deg, #ffcea6, #ff9b4a, #ffcea6);
+    --card-bg: #ffffff;
+    --benefit-bg: #f8f9fa;
+    --benefit-hover-bg: #ffffff;
+    --text-color: #212529;
+    --shadow-light: rgba(0,0,0,0.15);
+    --shadow-soft: rgba(0,0,0,0.05);
+    --savings-gradient: linear-gradient(135deg, #FFE5DD, #FFF3E0);
+}
+body.dark-mode{
+    --bg-color: #121212;
+    --hero-gradient: linear-gradient(135deg, #000000, #1c1c1c, #000000);
+    --card-bg: #1e1e1e;
+    --benefit-bg: #222;
+    --benefit-hover-bg: #2c2c2c;
+    --text-color: #f1f1f1;
+    --shadow-light: rgba(0,0,0,0.6);
+    --shadow-soft: rgba(0,0,0,0.4);
+    --savings-gradient: linear-gradient(135deg, #330c00, #382300);
+}
+* {transition: background 0.3s ease, color 0.3s ease, box-shadow 0.3s ease;}
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+.hero-section {
+    background: var(--hero-gradient);
+    color: var(--text-color);
+    padding: 80px 0;
+    position: relative;
+    overflow: hidden;
+}
+.gold-badge {
+    width: 80px;
+    height: 80px;
+    background: linear-gradient(135deg, #FFD700, #FFA726);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    box-shadow: 0 10px 30px rgba(255, 215, 0, 0.5);
+    font-size: 30px;
+    color: var(--text-color);
+}
+.membership-card {
+    background: var(--card-bg);
+    border-radius: 15px;
+    transition: all 0.3s ease;
+}
+.membership-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px var(--shadow-light);
+}
+.gold-card {
+    border: 2px solid #FFD700;
+    position: relative;
+
+}
+.popular-badge {
+    position: absolute;
+    top: 0;
+    right: 0;
+    background: linear-gradient(to right, #FFD700, #FFA726);
+    padding: 5px 15px;
+    font-size: 14px;
+    font-weight: 600;
+    color: white;
+    border-bottom-left-radius: 10px;
+}
+.btn-gold {
+    background: linear-gradient(to right, #FFD700, #FFA726);
+    color: white;
+    font-size: 18px;
+    padding: 12px;
+    border-radius: 10px;
+    transition: 0.3s ease;
+}
+.btn-gold:hover {
+    opacity: 0.9;
+    transform: scale(1.05);
+}
+.benefit-card {
+    background: var(--benefit-bg);
+    border-radius: 10px;
+    padding: 20px;
+    transition: 0.3s ease;
+}
+.benefit-card:hover {
+    background: var(--benefit-hover-bg);
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px var(--shadow-light);
+}
+.savings-section {
+    background: var(--savings-gradient);
+    border-radius: 15px;
+}
+.stat-box {
+    background: var(--card-bg);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px var(--shadow-soft);
+}
+body.dark-mode, body.dark-mode p,body.dark-mode h1,body.dark-mode h2,
+body.dark-mode h3,body.dark-mode h4,body.dark-mode h5,body.dark-mode h6,
+body.dark-mode span,body.dark-mode li,body.dark-mode small,body.dark-mode label {
+    color: #f1f1f1 !important;
+}
+body.dark-mode .card {color: #f1f1f1;}
+body.dark-mode ul li {color: #f1f1f1;}

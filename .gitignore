@@ -146,7 +146,6 @@ Thumbs.db
 
 # Static files
 staticfiles/
-static/
 
 # Media files
 media/

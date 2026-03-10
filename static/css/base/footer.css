@@ -1,0 +1,78 @@
+/* =========================
+   FOOTER SECTION
+========================= */
+
+.footer-section {
+    background-color: #2D3436;
+    color: #ffffff;
+    transition: background-color 0.3s ease;
+}
+
+.footer-title {
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.footer-subtitle {
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.footer-text {
+    font-size: 14px;
+    color: #cccccc;
+}
+
+.footer-links li {
+    margin-bottom: 8px;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: #cccccc;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #FF5722;
+}
+
+.social-icons a {
+    color: #ffffff;
+    font-size: 18px;
+    margin-right: 12px;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    color: #FF5722;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255,255,255,0.2);
+    font-size: 14px;
+    color: #cccccc;
+}
+
+/* =========================
+   LIGHT MODE SUPPORT
+========================= */
+
+body.light-mode .footer-section {
+    background-color: #f8f9fa;
+    color: #2D3436;
+}
+
+body.light-mode .footer-text,
+body.light-mode .footer-links a {
+    color: #555;
+}
+
+body.light-mode .footer-links a:hover,
+body.light-mode .social-icons a:hover {
+    color: #FF5722;
+}
+
+body.light-mode .footer-bottom {
+    border-top: 1px solid rgba(0,0,0,0.1);
+}

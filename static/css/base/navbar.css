@@ -1,0 +1,68 @@
+body {
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* DARK THEME */
+body.dark-mode {
+    background-color: #1e1e1e;
+    color: #f1f1f1;
+}
+
+/* Navbar Dark */
+.custom-navbar {
+    background-color: #2D3436;
+    transition: background-color 0.3s ease;
+}
+
+/* Light Mode Navbar */
+body.light-mode .custom-navbar {
+    background-color: #ffffff;
+}
+
+/* Light Mode Navbar Text */
+body.light-mode .navbar .nav-link,
+body.light-mode .navbar-brand {
+    color: #2D3436 !important;
+}
+
+/* Logo Box */
+.logo-box {
+    width: 40px;
+    height: 40px;
+    background-color: #FF5722;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Active Link */
+.custom-active {
+    background-color: #FF5722;
+    color: white !important;
+    border-radius: 8px;
+    padding: 8px 14px;
+}
+
+/* Hover Effect */
+.navbar-dark .navbar-nav .nav-link:hover {
+    background-color: rgba(255,255,255,0.1);
+    border-radius: 8px;
+}
+
+/* Light Mode Hover */
+body.light-mode .navbar .nav-link:hover {
+    background-color: rgba(0,0,0,0.05);
+    border-radius: 8px;
+}
+
+/* Mobile Spacing */
+@media (max-width: 991px) {
+    .navbar-nav {
+        margin-top: 15px;
+    }
+
+    .nav-link {
+        padding: 10px;
+    }
+}

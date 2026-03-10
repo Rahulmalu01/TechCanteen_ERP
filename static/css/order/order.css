@@ -1,0 +1,13 @@
+.card:hover {
+    transform: scale(1.02);
+    transition: .3s;
+}
+.hero {
+    background: linear-gradient(45deg, #ff5722, #ff8a65);
+    color: white;
+}
+.price {
+    color: #ff5722;
+    font-weight: bold;
+    font-size: 20px;
+}
